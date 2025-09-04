@@ -1,0 +1,126 @@
+{
+    "announcements": [
+        {
+            "message": "Welcome back to school!",
+            "created_at": "2025-07-21 07:00:00"
+        },
+        {
+            "message": "i am good to go",
+            "by": "Real Harmony Int. Admin",
+            "created_at": "2025-07-23 06:53:45"
+        },
+        {
+            "message": "SCHOOL OPENS ON 8TH SEPTEMBER 2025. AND IT MARKS THE BEGINING OF A NEW ACCADEMIC SESSION",
+            "by": "Real Harmony Int. Admin",
+            "created_at": "2025-07-23 08:37:25"
+        },
+        {
+            "message": "SCHOOL SUMMER COACHING IS CURRENTLY ONGOING",
+            "by": "Real Harmony Int. Admin",
+            "created_at": "2025-08-18 21:37:56"
+        }
+    ],
+    "news": [
+        {
+            "title": "SSCE Results Out",
+            "description": "Our students recorded 98% distinction.",
+            "file": "news1.jpg",
+            "date": "2024-07-18"
+        },
+        {
+            "title": "Inter-house Sports",
+            "description": "Yellow House wins the 2024 games!",
+            "file": "news3.jpg",
+            "date": "2024-05-11"
+        },
+        {
+            "title": "END OF YEAR PARTY 2025",
+            "description": "today is the end of the year party of 2025 section and it was indeed a great time",
+            "file": "1755498207_ChatGPTImageAug16202509_55_11PM.png",
+            "date": "2025-08-18"
+        }
+    ],
+    "gallery": {
+        "Academics": [
+            "1755489522_WhatsAppImage20250616at7.09.47PM.jpeg",
+            "1755489543_MixCollage17Jun20250513AM727.jpg"
+        ],
+        "Sports": [
+            "1755489580_ChatGPTImageJun16202501_53_21PM.png",
+            "1755489961_WhatsAppImage20250616at7.09.45PM.jpeg",
+            "1755490170_ChatGPTImageJun15202502_42_19AM.png",
+            "1753175200_036c87686c60409bb5d16b3ace9b870c.jpg"
+        ],
+        "Events": [
+            "1755492370_ChatGPTImageAug16202509_52_25PM.png",
+            "1755492411_ChatGPTImageAug16202509_55_11PM.png"
+        ],
+        "Facilities": [
+            "facility1.jpg",
+            "facility2.jpg",
+            "facility3.jpg"
+        ],
+        "Excursion": [
+            "1755491816_ChatGPTImageAug16202509_52_15PM.png",
+            "exc2.jpg",
+            "1755489287_IMG_20250718_122840removebgpreview.png"
+        ]
+    },
+    "spotlights": {
+        "Best Students": [
+            {
+                "name": "Augustine Ndulue",
+                "description": "BEST STUDENT WEB DESIGNS",
+                "image": "1755492566_ChatGPTImageAug16202509_55_11PM.png"
+            },
+            {
+                "name": "success ndulue",
+                "description": "best student ss3 science",
+                "image": "1755495088_ChatGPTImageAug16202509_52_25PM.png"
+            },
+            {
+                "name": "success ndulue",
+                "description": "best student ss2 science",
+                "image": "1755496485_IMG_20250718_122849removebgpreview.png"
+            }
+        ],
+        "Prefects": [],
+        "Alumni": [
+            {
+                "name": "mike john",
+                "description": "wel renounced programmer",
+                "image": "1755496559_ChatGPTImageAug13202506_55_35AM.png"
+            }
+        ]
+    },
+    "testimonials": [
+        {
+            "name": "Augustine Ndulue",
+            "message": "real harmony is the best school ever. all my family has been attending the school fron day 1"
+        }
+    ],
+    "timetables": {
+        "SS2": {
+            "file": "ss2_timetable_1753256150.jpg",
+            "date": "2025-07-23"
+        }
+    },
+    "hero_media": [
+        {
+            "file": "hero_1753509912_469.png",
+            "caption": ""
+        },
+        {
+            "file": "hero_1753509946_192.mp4",
+            "caption": ""
+        },
+        {
+            "file": "hero_1753509977_574.png",
+            "caption": ""
+        },
+        {
+            "file": "hero_1753510027_243.mp4",
+            "caption": ""
+        }
+    ]
+}

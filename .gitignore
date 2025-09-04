@@ -1,0 +1,25 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHP / Composer
+/vendor/
+
+# Node (if you used any tooling)
+node_modules/
+
+# Env & secrets
+.env
+.env.*
+*.env
+config.php
+db.php
+
+# Uploads & caches (usually large / not for Git)
+uploads/
+storage/
+cache/
+*.log
+*.sql
